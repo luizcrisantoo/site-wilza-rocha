@@ -1,0 +1,9 @@
+/* Paleta da Clínica Wilza Rocha: azul-marinho e areia da logo */
+:root {
+  --brand: #14304d; --brand-strong: #10283f; --brand-deep: #0c1e30; --gold: #efe5d6; --accent: #b8a07a; --wine: #071220; --wine-deep: #040b15;
+  --bg-1: #fbfaf8; --bg-2: #f4f1ec; --bg-3: #e7e1d7; --bg-4: #10283f; --bg-5: #0f2236; --bg-6: #0c1e30; --bg-7: #081625;
+  --text: #18202a; --text-muted: #4b535f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e5ddd0; --line: #ebe6de;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
